@@ -2,7 +2,7 @@
 title: 'Nuostabus dalykas'
 description: 'Dalykas kuris priverte mano pasauli pavirsti moliugu'
 pubDate: 'Dec 01 2026'
-
+heroImage: '../../assets/moliugas.jpg'
 ---
 
 #Eina sau...
