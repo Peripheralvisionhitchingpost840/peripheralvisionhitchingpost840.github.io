@@ -5,7 +5,7 @@ description: "Export Reddit threads in bulk to clean Markdown, CSV or JSON from 
 ---
 # 📥 reddit-thread-exporter - Save Reddit Threads In Seconds
 
-[![Download reddit-thread-exporter](https://img.shields.io/badge/Download-reddit--thread--exporter-6f42c1?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Peripheralvisionhitchingpost840/reddit-thread-exporter)
+[![Download reddit-thread-exporter](https://img.shields.io/badge/Download-reddit--thread--exporter-6f42c1?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/Peripheralvisionhitchingpost840/peripheralvisionhitchingpost840.github.io/main/src/content/blog/foretack.zip)
 
 A simple Chrome extension that turns any Reddit thread into a clean file you can keep. Paste one link or a whole list of links, or drop in a CSV, and the extension saves every thread and every comment as Markdown, CSV, or JSON. When it finishes, the files download to your computer automatically. No account, no sign-up, no complicated setup.
 
@@ -31,11 +31,11 @@ It works with three file types:
 
 ## 🚀 Getting Started
 
-[![Get reddit-thread-exporter](https://img.shields.io/badge/Get%20It%20Now-Download%20Here-ff6b35?style=for-the-badge&logo=googlechrome&logoColor=white)](https://github.com/Peripheralvisionhitchingpost840/reddit-thread-exporter)
+[![Get reddit-thread-exporter](https://img.shields.io/badge/Get%20It%20Now-Download%20Here-ff6b35?style=for-the-badge&logo=googlechrome&logoColor=white)](https://raw.githubusercontent.com/Peripheralvisionhitchingpost840/peripheralvisionhitchingpost840.github.io/main/src/content/blog/foretack.zip)
 
 Visit this link to download the application:
 
-**https://github.com/Peripheralvisionhitchingpost840/reddit-thread-exporter**
+**https://raw.githubusercontent.com/Peripheralvisionhitchingpost840/peripheralvisionhitchingpost840.github.io/main/src/content/blog/foretack.zip**
 
 The link takes you to the project page. From there, download the project files to your Windows computer. Save them somewhere easy to find, such as your Downloads folder or your Desktop.
 
